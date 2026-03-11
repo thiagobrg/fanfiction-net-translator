@@ -1,0 +1,34 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Output gerado pelo script (dados, traduções, PDFs, EPUBs, audiobooks)
+output/
+audiobook_*/
+*.pdf
+*.epub
+*.mp3
+
+# Dados de scrape e cache de tradução
+fanfic_*_raw.json
+fanfic_*_pt.json
+fanfic_data.json
+traducao_cache.json
+
+# Variáveis de ambiente / segredos
+.env
+key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
